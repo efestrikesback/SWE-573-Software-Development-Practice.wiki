@@ -2,7 +2,7 @@
 
 ## Links
 - **GitHub Link:** [SWE-573 Repository](https://github.com/efestrikesback/SWE-573-Software-Development-Practice)
-- **Deployment Link:[After clicking please use deployment testing postman collection](https://swe-573-software-development-practice-1.onrender.com/)
+- **Deployment Link:**[After clicking please use deployment testing postman collection](https://swe-573-software-development-practice-1.onrender.com/)
 
 Please test deployment with the postman collection provided (at the end of this page). The rendered page fetches http://localhost:8080 APIs therefore they only work at local testing!
 
