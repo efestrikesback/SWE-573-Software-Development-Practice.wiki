@@ -54,7 +54,7 @@ Index page is HTML based, form actions trigger simple JavaScript based scripts  
 
 
 
-###TEST RESULTS EXPORTED FROM POSTGRESQL
+## TEST RESULTS EXPORTED FROM POSTGRESQL
 [membership.csv](https://github.com/efestrikesback/SWE-573-Software-Development-Practice/files/15152929/membership.csv)
 [token.csv](https://github.com/efestrikesback/SWE-573-Software-Development-Practice/files/15152930/token.csv)
 [user_profile.csv](https://github.com/efestrikesback/SWE-573-Software-Development-Practice/files/15152931/user_profile.csv)
@@ -62,7 +62,7 @@ Index page is HTML based, form actions trigger simple JavaScript based scripts  
 [community.csv](https://github.com/efestrikesback/SWE-573-Software-Development-Practice/files/15152933/community.csv)
 
 
-###POSTMAN COLLECTION FOR TESTING
+## POSTMAN COLLECTION FOR TESTING
 [MVP Collection.postman_collection.json](https://github.com/efestrikesback/SWE-573-Software-Development-Practice/files/15152986/MVP.Collection.postman_collection.json)
 
 
