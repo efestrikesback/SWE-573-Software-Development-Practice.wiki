@@ -2,7 +2,10 @@
 
 ## Links
 - **GitHub Link:** [SWE-573 Repository](https://github.com/efestrikesback/SWE-573-Software-Development-Practice)
-- **Deployment Link:** WIP
+- **Deployment Link:[** WIP](https://swe-573-software-development-practice-1.onrender.com/)
+
+Please test deployment with the postman collection provided (at the end of this page). The rendered page fetches http://localhost:8080 APIs therefore they only work at local testing!
+
 
 ## User Login Info and Content
 
@@ -62,8 +65,11 @@ Index page is HTML based, form actions trigger simple JavaScript based scripts  
 [community.csv](https://github.com/efestrikesback/SWE-573-Software-Development-Practice/files/15152933/community.csv)
 
 
-## POSTMAN COLLECTION FOR TESTING
+## POSTMAN COLLECTION FOR LOCAL TESTING ENVIRONMENT
 [MVP Collection.postman_collection.json](https://github.com/efestrikesback/SWE-573-Software-Development-Practice/files/15152986/MVP.Collection.postman_collection.json)
+
+## POSTMAN COLLECTION FOR DEPLOYMENT TESTING
+[MVP Collection Deployment.postman_collection.json](https://github.com/efestrikesback/SWE-573-Software-Development-Practice/files/15153584/MVP.Collection.Deployment.postman_collection.json)
 
 
 
