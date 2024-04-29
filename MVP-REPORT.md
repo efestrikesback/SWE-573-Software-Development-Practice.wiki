@@ -55,7 +55,8 @@ Index page is HTML based, form actions trigger simple JavaScript based scripts  
 - **Community Creation & Membership:** DONE
   - It is currently possible to create and join communities. Archiving community and leaving a community will be added for the final version.
 
-
+- **DEPLOYMENT:** PARTIALLY DONE
+Backend service is functional at [Render](https://swe-573-software-development-practice-1.onrender.com/) once opened please use Postman to test!
 
 ## TEST RESULTS EXPORTED FROM POSTGRESQL
 [membership.csv](https://github.com/efestrikesback/SWE-573-Software-Development-Practice/files/15152929/membership.csv)
@@ -85,7 +86,7 @@ Index page is HTML based, form actions trigger simple JavaScript based scripts  
 - **Database:** PostgreSQL will be containerized for deployment.
 - **Frontend (if applicable):** Basic HTML/CSS/JS for demonstration purposes will be changed to a modern framework.
 - **CI/CD:** GitHub
-- **Deployment:** Docker, Docker Compose on Amazon EC2.
+- **Deployment:** Docker, Docker Compose on (Currently Render)Amazon EC2.
 
 
 
