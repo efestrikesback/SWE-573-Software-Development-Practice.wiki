@@ -52,6 +52,18 @@ Index page is HTML based, form actions trigger simple JavaScript based scripts  
 - **Community Creation & Membership:** DONE
   - It is currently possible to create and join communities. Archiving community and leaving a community will be added for the final version.
 
+
+
+
+[membership.csv](https://github.com/efestrikesback/SWE-573-Software-Development-Practice/files/15152929/membership.csv)
+[token.csv](https://github.com/efestrikesback/SWE-573-Software-Development-Practice/files/15152930/token.csv)
+[user_profile.csv](https://github.com/efestrikesback/SWE-573-Software-Development-Practice/files/15152931/user_profile.csv)
+[_user.csv](https://github.com/efestrikesback/SWE-573-Software-Development-Practice/files/15152932/_user.csv)
+[community.csv](https://github.com/efestrikesback/SWE-573-Software-Development-Practice/files/15152933/community.csv)
+
+
+
+
 ### TODO
 - Role management within communities
 - Dynamic role assignment
