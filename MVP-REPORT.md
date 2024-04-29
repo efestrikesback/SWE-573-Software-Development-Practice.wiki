@@ -13,18 +13,14 @@
 
 ## Instructions to Build the Application
 
-1. Clone the Git repository: 
-```sh
-git clone https://github.com/efestrikesback/SWE-573-Software-Development-Practice.git
+1. Clone the Git repository: git clone https://github.com/efestrikesback/SWE-573-Software-Development-Practice.git
 2. Download PostgreSQL and create a database named "DEVCOM": [PostgreSQL](https://www.postgresql.org/)
 3. Change properties from application.yml if needed
 4. Make sure you have OpenJDK 17: java -version
 5. Build the application using Maven from Maven Goals: mvn clean install
 ![image](https://github.com/efestrikesback/SWE-573-Software-Development-Practice/assets/96078086/7da093bd-c2e7-40f2-92fd-ab8e6da80cb3)
 
-6. Run the application (select Devcom then choose Run or): 
-```sh
-java -jar target/DEVCOM-0.0.1-SNAPSHOT.jar
+6. Run the application (select Devcom then choose Run or): java -jar target/DEVCOM-0.0.1-SNAPSHOT.jar
 7. Testing endpoints
 7.1 Install Postman: [Postman](https://www.postman.com/downloads/) and use the provided(at the end of this page) collections OR
 7.2 Go to (http://localhost:8080/)
