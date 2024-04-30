@@ -5,6 +5,7 @@
 - **Deployment Link:**[After clicking please use deployment testing postman collection](https://swe-573-software-development-practice-1.onrender.com/)
 
 Please test deployment with the postman collection provided (at the end of this page). The rendered page fetches http://localhost:8080 APIs therefore they only work at local testing!
+In addition to that, it takes 50-70 secs for service to start up(currently the backend and db are hosted on Render's free service)!
 
 
 ## User Login Info and Content
