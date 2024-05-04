@@ -2,10 +2,12 @@
 
 ## Links
 - **GitHub Link:** [SWE-573 Repository](https://github.com/efestrikesback/SWE-573-Software-Development-Practice)
-- **Deployment Link:**[After clicking please use deployment testing postman collection](https://swe-573-software-development-practice-1.onrender.com/)
+- **Deployment Link:**[Basic endpoint testing](http://13.60.66.40:8080/)
 
-Please test deployment with the postman collection provided (at the end of this page). The rendered page fetches http://localhost:8080 APIs therefore they only work at local testing!
-In addition to that, it takes 50-70 secs for service to start up(currently the backend and db are hosted on Render's free service)!
+Testing 
+1) Register User  (username email and password are mandatory)
+2) Login (use the registered user's email and password, then check the f12 console to see the authentication response)
+3) Create a community (authentication token is stored at the local storage simply create a community, community list will be added!)
 
 
 ## User Login Info and Content
@@ -56,8 +58,8 @@ Index page is HTML based, form actions trigger simple JavaScript based scripts  
 - **Community Creation & Membership:** DONE
   - It is currently possible to create and join communities. Archiving community and leaving a community will be added for the final version.
 
-- **DEPLOYMENT:** PARTIALLY DONE
-Backend service is functional at [Render](https://swe-573-software-development-practice-1.onrender.com/) once opened please use Postman to test!
+- **DEPLOYMENT:**  DONE
+Backend service is functional at [Amazon Ec2 instance](http://13.60.66.40:8080/) once opened please use Postman to test!
 
 ## TEST RESULTS EXPORTED FROM POSTGRESQL
 [membership.csv](https://github.com/efestrikesback/SWE-573-Software-Development-Practice/files/15152929/membership.csv)
@@ -67,12 +69,11 @@ Backend service is functional at [Render](https://swe-573-software-development-p
 [community.csv](https://github.com/efestrikesback/SWE-573-Software-Development-Practice/files/15152933/community.csv)
 
 
-## POSTMAN COLLECTION FOR LOCAL TESTING ENVIRONMENT
+## POSTMAN COLLECTION FOR LOCAL TESTING ENVIRONMENT (Not applicable anymore, URLs have been changed to http://13.60.66.40:8080/)
 [MVP Collection.postman_collection.json](https://github.com/efestrikesback/SWE-573-Software-Development-Practice/files/15152986/MVP.Collection.postman_collection.json)
 
-## POSTMAN COLLECTION FOR DEPLOYMENT TESTING
+## POSTMAN COLLECTION FOR DEPLOYMENT TESTING (Not applicable anymore, URLs have been changed to http://13.60.66.40:8080/)
 [MVP Collection Deployment.postman_collection.json](https://github.com/efestrikesback/SWE-573-Software-Development-Practice/files/15153584/MVP.Collection.Deployment.postman_collection.json)
-
 
 
 
