@@ -1,5 +1,7 @@
 # Milestone Report: Swe573 2024 Spring
 
+## Important note the service has finally deployed, therefore API endpoints have changed to http://13.60.66.40:8080/
+
 ## Links
 - **GitHub Link:** [SWE-573 Repository](https://github.com/efestrikesback/SWE-573-Software-Development-Practice)
 - **Deployment Link:**[Basic endpoint testing](http://13.60.66.40:8080/)
