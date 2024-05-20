@@ -3,7 +3,7 @@
 | Deliverable       | Link                |
 |-------------------|---------------------|
 | Demo video        | [Click Here For Video](video link)     |
-| Deliverables Repository     | [Click here for final report](raporun PDFsi)  |
+| Deliverables Repository     | [Click here for final report](https://github.com/efestrikesback/SWE-573-Software-Development-Practice/tree/main/deliverables)  |
 | Wiki page         | [Click here for wiki page link](https://github.com/efestrikesback/SWE-573-Software-Development-Practice/wiki)      |
 | Repository        | [Click here Repository link](https://github.com/efestrikesback)     |
 | Tag Version        | [Click here Tag version URL](https://github.com/efestrikesback/SWE-573-Software-Development-Practice/releases/tag/v0.9)     | 
