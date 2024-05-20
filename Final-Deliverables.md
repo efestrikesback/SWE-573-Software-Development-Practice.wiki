@@ -19,6 +19,7 @@
 | efx99@gmail.com      | efx999            | Member of all communities, has profile                               |
 | cankut@outlook.com   | aaa               | Has no profile, has no ownership, has no membership                  |
 | efeG@outlook.com     | efe               | Has a profile, owner of “Java Developers”, member of “GYM RATZ”      |
+| video@outlook.com     | efe               | Reserved for video recording                                        |
 
 
 
