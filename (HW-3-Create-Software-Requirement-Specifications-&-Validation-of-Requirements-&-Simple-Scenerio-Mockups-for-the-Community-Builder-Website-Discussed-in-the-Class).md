@@ -88,3 +88,55 @@ The development process includes:
 - **Prototype Testing:** Early testing of the website for user feedback.
 - **Continuous Feedback Loop:** Regular updates and refinements based on user input.
 
+## 7. Requirements Final 
+
+### Functional Requirements
+
+**Community Management**
+1. **Create Communities:** Allow users to create communities by defining community name, post templates, and description.
+2. **Post Templates:** Provide a mechanism to create information schemas for posts to define shared information types.
+3. **Multiple Schemas:** Allow builders to create multiple schemas as needed.
+4. **Data Fields:** Enable adding data fields to schemas, marking them as required or optional, with specified data types (e.g., geolocation, date, text, image, audio, video).
+5. **Unlimited Fields:** No limit on the number of data fields in a schema.
+6. **Schema Management:** Provide mechanisms to create, update, and delete schemas after community creation.
+7. **Enforced Schema Selection:** Require users to choose a community-specific schema before posting.
+
+**Authorization, Roles, and Permissions**
+8. **Roles:** Include roles such as "Owner," "Creator," "Moderator," and "User," with "User" as the global default role.
+9. **Creator Role:** Assign one "Creator" per community, who cannot be changed.
+10. **Promotion/Demotion:** Allow "Creator" to promote/demote "Users" to/from "Owner."
+11. **Owner Restrictions:** Prevent "Owners" from demoting or kicking other "Owners."
+12. **Moderator Role:** Allow "Creators" and "Owners" to promote/demote "Users" to/from "Moderator."
+13. **Moderation Powers:** Allow "Moderators" to kick "Users" and edit/delete their posts.
+14. **Reporting:** Enable "Users" to report posts and "Moderators."
+
+**Identity Management**
+15. **Profile Page:** Provide a profile page for each "User."
+16. **Profile Customization:** Allow "Users" to have an avatar, description, and username.
+17. **Manage Identity:** Enable "Users" to create/update/delete profile information.
+18. **Community Roles:** Display a list of all communities subscribed to and roles assigned on the profile page.
+19. **Manage Subscriptions:** Allow "Users" to manage community subscriptions on the profile page.
+
+**Security and Interaction**
+20. **No Direct Messaging:** Disallow direct messaging between "Users."
+21. **View Profiles:** Allow "Users" to view other "Users'" avatars, descriptions, and community subscriptions.
+22. **Post Interaction:** Allow "Users" to like/upvote and comment on posts.
+23. **Authentication:** Provide an authentication mechanism.
+24. **Post Priority:** Prioritize most liked/upvoted posts in community main pages.
+25. **Community Tags:** Allow "Creators" and "Owners" to tag/label communities.
+26. **Community Recommendations:** Recommend communities to "Users" based on tags of subscribed communities.
+27. **Private Communities:** Allow communities to be made private, with recruitment via invitation only.
+28. **Search Mechanism:** Provide search mechanisms for finding communities and posts.
+
+### Non-Functional Requirements
+
+1. **Scalability:** The system should handle a large number of users, communities, and posts efficiently.
+2. **Performance:** Ensure quick response times for all actions, especially searching and schema-related operations.
+3. **Usability:** The user interface should be intuitive and easy to navigate for all user roles.
+4. **Security:** Implement robust security measures to protect user data and community content.
+5. **Reliability:** Ensure high availability and minimal downtime.
+6. **Maintainability:** Codebase should be modular and well-documented to facilitate maintenance and updates.
+7. **Data Integrity:** Ensure accurate and consistent data, especially in schema management and role assignments.
+8. **Compliance:** Adhere to relevant data protection and privacy regulations.
+
+
