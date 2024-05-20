@@ -2,7 +2,7 @@
 
 | Deliverable       | Link                |
 |-------------------|---------------------|
-| Demo video        | [Click Here For Video](video link)     |
+| Demo video        | [Click Here For Video](https://drive.google.com/file/d/1bA8-1HyMg1GAs8IRcSCoq9wTrTFaRbvF/view?usp=sharing)     |
 | Deliverables Repository     | [Click here for final report](https://github.com/efestrikesback/SWE-573-Software-Development-Practice/tree/main/deliverables)  |
 | Wiki page         | [Click here for wiki page link](https://github.com/efestrikesback/SWE-573-Software-Development-Practice/wiki)      |
 | Repository        | [Click here Repository link](https://github.com/efestrikesback)     |
