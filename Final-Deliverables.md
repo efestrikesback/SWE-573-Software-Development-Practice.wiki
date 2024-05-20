@@ -9,7 +9,17 @@
 | Tag Version        | [Click here Tag version URL](https://github.com/efestrikesback/SWE-573-Software-Development-Practice/releases/tag/v0.9)     | 
 | Deployment URL        | [Click here Deployment link](http://13.53.129.204:8080/)     | 
 
-Test users are given in the report PDF.
+# TEST USERS FOR DEPLOYED APP 
+
+| Email                | Password          | Role                                                                 |
+|----------------------|-------------------|----------------------------------------------------------------------|
+| ahmet@ahmet.com      | ahmet@ahmet.com   | Owner of “EU4 Fans”                                                  |
+| fer@fer.com          | fer@fer.com       | Owner of “GYM RATZ”                                                  |
+| dira@gmailcom        | dira@gmailcom     | Has no profile, has no ownership, has no membership                  |
+| efx99@gmail.com      | efx999            | Member of all communities, has profile                               |
+| cankut@outlook.com   | aaa               | Has no profile, has no ownership, has no membership                  |
+| efeG@outlook.com     | efe               | Has a profile, owner of “Java Developers”, member of “GYM RATZ”      |
+
 
 
 ### ENTITIES
