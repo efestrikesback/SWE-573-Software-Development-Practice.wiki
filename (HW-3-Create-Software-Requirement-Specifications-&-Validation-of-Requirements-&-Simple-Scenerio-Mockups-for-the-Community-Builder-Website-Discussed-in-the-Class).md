@@ -93,6 +93,7 @@ The development process includes:
 ### Functional Requirements
 
 **Community Management**
+
 1. **Create Communities:** Allow users to create communities by defining community name, post templates, and description.
 2. **Post Templates:** Provide a mechanism to create information schemas for posts to define shared information types.
 3. **Multiple Schemas:** Allow builders to create multiple schemas as needed.
@@ -102,6 +103,7 @@ The development process includes:
 7. **Enforced Schema Selection:** Require users to choose a community-specific schema before posting.
 
 **Authorization, Roles, and Permissions**
+
 8. **Roles:** Include roles such as "Owner," "Creator," "Moderator," and "User," with "User" as the global default role.
 9. **Creator Role:** Assign one "Creator" per community, who cannot be changed.
 10. **Promotion/Demotion:** Allow "Creator" to promote/demote "Users" to/from "Owner."
@@ -111,6 +113,7 @@ The development process includes:
 14. **Reporting:** Enable "Users" to report posts and "Moderators."
 
 **Identity Management**
+
 15. **Profile Page:** Provide a profile page for each "User."
 16. **Profile Customization:** Allow "Users" to have an avatar, description, and username.
 17. **Manage Identity:** Enable "Users" to create/update/delete profile information.
@@ -118,6 +121,7 @@ The development process includes:
 19. **Manage Subscriptions:** Allow "Users" to manage community subscriptions on the profile page.
 
 **Security and Interaction**
+
 20. **No Direct Messaging:** Disallow direct messaging between "Users."
 21. **View Profiles:** Allow "Users" to view other "Users'" avatars, descriptions, and community subscriptions.
 22. **Post Interaction:** Allow "Users" to like/upvote and comment on posts.
