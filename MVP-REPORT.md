@@ -1,5 +1,7 @@
 # Milestone Report: Swe573 2024 Spring
 
+# Deployment links are outdated please refer to [final deliverables page](https://github.com/efestrikesback/SWE-573-Software-Development-Practice/wiki/Final-Deliverables).
+
 ## Important note the service has finally deployed, therefore API endpoints have changed to http://13.60.66.40:8080/
 
 ## Links
